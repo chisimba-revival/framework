@@ -85,9 +85,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grassguide-pending-20261128/source-manifest.json",
-      "manifest_sha256": "0053bc5f936e3721945f33150225cd85080eaf3cfd7c67ac5dfec5d6895acfe1",
-      "overlays": "/srv/kengalearn/grassguide-pending-20261128/private-overlays.json",
+      "manifest": "/srv/kengalearn/grassguide-play-20261201/source-manifest.json",
+      "manifest_sha256": "3f18f33be1d20a5ab46a8eec17926b97043efbf7ef181364f24c934374d53f0c",
+      "overlays": "/srv/kengalearn/grassguide-play-20261201/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
     {
@@ -149,6 +149,18 @@
       "manifest_sha256": "f7b20559ddfe5bcda513081bce49eec957f9f6ba9911e4864c38e03fc5804066",
       "overlays": "/srv/myhairplanner.com/password-release-20261124-v2/private-overlays.json",
       "overlays_sha256": "37459e6c31a24f0ad8a98d56ee7fa4ba6cde8c4d5a6446c79588d677311bb3e1"
+    },
+    {
+      "key": "grassworker",
+      "site": "kengalearn.com",
+      "ssh": "derek@104.248.35.30",
+      "source": "/srv/kengalearn/app/current",
+      "runtime_root": "/var/www/html",
+      "container": "kengalearn-grassguide-worker",
+      "manifest": "/srv/kengalearn/grassguide-play-20261201/source-manifest.json",
+      "manifest_sha256": "3f18f33be1d20a5ab46a8eec17926b97043efbf7ef181364f24c934374d53f0c",
+      "overlays": "/srv/kengalearn/grassguide-play-20261201/private-overlays.json",
+      "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     }
   ],
   "staged_rollout": {

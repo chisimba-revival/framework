@@ -1,4 +1,4 @@
-# KengaLearn Play integration — prepared, not deployed
+# KengaLearn Play integration — deployed 1 December 2026
 
 App 1.10.0/code 19, commit 3225946, pushed to private grassapp main and feature
 branch. Signed AAB and debug APK in local work/grassguide-play-20261201.
@@ -15,17 +15,20 @@ audit clean; real-PDO tests, existing provider tests, browser approval and app
 premium dialogue checks passed. Production-clone upgrade and repeat preserved
 195 business tables; both new tables created; checkout disabled; HTTP probes pass.
 
-NOT DEPLOYED. Automatic approval review rejected the live worker stop/release
-switch because current authorisation was preparation. Ask Derek to approve
-that concrete live update before running it. Existing KengaLearn deployment
-uses shared locks and needs no sudo (root SSH and sudo unavailable). Do not
-bypass the deployment rejection.
+Derek explicitly approved deployment on 1 December. Live deployment completed
+using the established shared-lock procedure as the existing deployment user.
+Pre-deployment backup: /srv/kengalearn/backups/shared-20261201-043548.
+All 195 protected tables and site navigation remained unchanged. Feed retains
+177 species, 659 free and 208 commercial-edition images. Both new tables exist;
+checkout remains disabled. Homepage/login/reset smoke checks pass.
 
-After approval: use staged deploy.py then start-worker.py as existing deployment
-user; review logs and full web/worker manifest, update automated-backup worker
-compose reference and fleet record. The staged worker adds Play reconciliation
-and passes only the two named Google configuration variables from web to worker.
-Checkout remains off: actual service account, storage key, Play product/base plan
-and licence-tester transactions are still pending. Never claim a real purchase
-has passed. See grassapp GOOGLE_PLAY_SETUP.md and payment-service/GOOGLE_PLAY.md.
-Google verification uses polling, not RTDN; independent lifetime access retained.
+Full-source audits passed in web and restarted worker (13,695 files each).
+Unauthenticated billingconfig POST returns 401; reconciliation reports Google
+Play not configured. The worker now includes reconciliation and passes only
+the two named Google configuration variables from web. Automated backup
+source.json now references this release's worker.compose.json.
+
+Actual Google service account, storage key, product/base plan and licence-tester
+transactions remain pending. No real purchase has been tested. See grassapp
+GOOGLE_PLAY_SETUP.md and payment-service/GOOGLE_PLAY.md. Verification uses
+polling, not RTDN; independent lifetime access is retained.
