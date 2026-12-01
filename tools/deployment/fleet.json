@@ -85,9 +85,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grassguide-media-layout-20261201/source-manifest.json",
-      "manifest_sha256": "08f30adde030d9507ce6cb4830e1aca68879d2ec4ebc79a450c123708d558d3d",
-      "overlays": "/srv/kengalearn/grassguide-media-layout-20261201/private-overlays.json",
+      "manifest": "/srv/kengalearn/grassguide-photo-report-20261201/source-manifest.json",
+      "manifest_sha256": "0c3c03c70155244055b90278ee326d7ca6684185c5476d0dd1eb25f3776b372a",
+      "overlays": "/srv/kengalearn/grassguide-photo-report-20261201/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
     {
@@ -157,19 +157,19 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/grassguide-media-layout-20261201/source-manifest.json",
-      "manifest_sha256": "08f30adde030d9507ce6cb4830e1aca68879d2ec4ebc79a450c123708d558d3d",
-      "overlays": "/srv/kengalearn/grassguide-media-layout-20261201/private-overlays.json",
+      "manifest": "/srv/kengalearn/grassguide-photo-report-20261201/source-manifest.json",
+      "manifest_sha256": "0c3c03c70155244055b90278ee326d7ca6684185c5476d0dd1eb25f3776b372a",
+      "overlays": "/srv/kengalearn/grassguide-photo-report-20261201/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     }
   ],
   "staged_rollout": {
-    "description": "KengaLearn grass media upload, external link and existing media sections clarified; other sites unchanged.",
-    "framework_commit": "82f9b114f75a59c0deda3622c86d53d86f0ab440",
-    "modules_commit": "3271a8855a42fadf3da48f3741cba6a88bab7179",
+    "description": "KengaLearn administrator upload and NC import report; other sites unchanged.",
+    "framework_commit": "a4af216371351965721159c0a637ae09f2cf30fc",
+    "modules_commit": "93fcf85e3e0cb2f9f8a07d2017ab7b0db5c72e43",
     "completed_sites": [
       "kengalearn.com"
     ],
-    "record": "rollouts/20261201-kengalearn-media-layout.md"
+    "record": "rollouts/20261201-kengalearn-photo-report.md"
   }
 }
