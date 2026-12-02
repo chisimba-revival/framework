@@ -85,9 +85,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grassguide-nc-default-20261201/source-manifest.json",
-      "manifest_sha256": "c5427156f70064336b6a43d50df48fc4dbd2f0edce40ba39d7ab708f3d95e837",
-      "overlays": "/srv/kengalearn/grassguide-nc-default-20261201/private-overlays.json",
+      "manifest": "/srv/kengalearn/grassguide-subscribe-20261202/source-manifest.json",
+      "manifest_sha256": "883e5f63383d612894e3b06f3213eec563270dfe5a1e6a42eb5f59561bc35a17",
+      "overlays": "/srv/kengalearn/grassguide-subscribe-20261202/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
     {
@@ -157,19 +157,19 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/grassguide-nc-default-20261201/source-manifest.json",
-      "manifest_sha256": "c5427156f70064336b6a43d50df48fc4dbd2f0edce40ba39d7ab708f3d95e837",
-      "overlays": "/srv/kengalearn/grassguide-nc-default-20261201/private-overlays.json",
+      "manifest": "/srv/kengalearn/grassguide-subscribe-20261202/source-manifest.json",
+      "manifest_sha256": "883e5f63383d612894e3b06f3213eec563270dfe5a1e6a42eb5f59561bc35a17",
+      "overlays": "/srv/kengalearn/grassguide-subscribe-20261202/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     }
   ],
   "staged_rollout": {
-    "description": "KengaLearn NC replacement upload default; other sites unchanged.",
-    "framework_commit": "a6d511523ebba8ae5d7328645584e22d7f908aba",
-    "modules_commit": "790a376da759d346104d03c5917ba936e53bb2e7",
+    "description": "KengaLearn guided Grass App subscription return; other sites unchanged.",
+    "framework_commit": "ed728cca5fe77945fb77352ee0c7b3686b6c20d2",
+    "modules_commit": "8b3b84b3c7b26373b2f3cd18744f3f11b2ac4f80",
     "completed_sites": [
       "kengalearn.com"
     ],
-    "record": "rollouts/20261201-kengalearn-nc-default.md"
+    "record": "rollouts/20261202-kengalearn-subscription-journey.md"
   }
 }
