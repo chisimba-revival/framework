@@ -85,9 +85,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grassguide-messages-20261202/source-manifest.json",
-      "manifest_sha256": "aa8ef096a801a71ee8e8c740233d44457527a64afb5a5c2200e01a44b0028ed8",
-      "overlays": "/srv/kengalearn/grassguide-messages-20261202/private-overlays.json",
+      "manifest": "/srv/kengalearn/knowledgemap-markdown-20261203/source-manifest.json",
+      "manifest_sha256": "6d8cba52524b3a955a6b78572d2785fb79da05a58f64807cd16f3cd2cbc31724",
+      "overlays": "/srv/kengalearn/knowledgemap-markdown-20261203/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
     {
@@ -157,19 +157,19 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/grassguide-messages-20261202/source-manifest.json",
-      "manifest_sha256": "aa8ef096a801a71ee8e8c740233d44457527a64afb5a5c2200e01a44b0028ed8",
-      "overlays": "/srv/kengalearn/grassguide-messages-20261202/private-overlays.json",
+      "manifest": "/srv/kengalearn/knowledgemap-markdown-20261203/source-manifest.json",
+      "manifest_sha256": "6d8cba52524b3a955a6b78572d2785fb79da05a58f64807cd16f3cd2cbc31724",
+      "overlays": "/srv/kengalearn/knowledgemap-markdown-20261203/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     }
   ],
   "staged_rollout": {
-    "description": "KengaLearn Grass App messages and modern utility screens; other sites unchanged.",
-    "framework_commit": "72340bb3ba7e24b1027edae0bf3f862733f9a518",
-    "modules_commit": "c24e314051a4309d2a7e89ef1a7f4f752779be0f",
+    "description": "KengaLearn Knowledge Map Markdown export from reconciled GitHub main; other sites unchanged.",
+    "framework_commit": "be2e79ba1027c93a09f24c827e4b3421f285a232",
+    "modules_commit": "86ec0955593bc8fadb6769e997cf1c2894409be1",
     "completed_sites": [
       "kengalearn.com"
     ],
-    "record": "rollouts/20261202-kengalearn-app-messages.md"
+    "record": "rollouts/20261203-kengalearn-markdown.md"
   }
 }
