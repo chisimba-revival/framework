@@ -138,7 +138,7 @@ def main():
     b = sub.add_parser('build')
     b.add_argument('--framework', required=True)
     b.add_argument('--modules', required=True)
-    b.add_argument('--branch', default='release/consolidation-20260930')
+    b.add_argument('--branch', default='main')
     b.add_argument('--output', required=True)
     v = sub.add_parser('verify')
     v.add_argument('--root', required=True)

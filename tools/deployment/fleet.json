@@ -1,12 +1,12 @@
 {
   "pins": {
     "framework": {
-      "branch": "release/consolidation-20260930",
+      "branch": "main",
       "commit": "80c8fac75c61d663a24ddf4ed6b58b9d605b4f0d",
       "remote": "git@github.com:chisimba-revival/framework.git"
     },
     "modules": {
-      "branch": "release/consolidation-20260930",
+      "branch": "main",
       "commit": "5a028c909864db482fcecdbfc8e05dbcf8129bcf",
       "remote": "git@github.com:chisimba-revival/modules.git"
     }

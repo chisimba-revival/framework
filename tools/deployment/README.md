@@ -1,7 +1,7 @@
 # One common development codebase
 
 This is an active development workflow, not a stable-release channel. The common
-branch is `release/consolidation-20260930` in both framework and modules. Merge
+branch is `main` in both framework and modules. Merge
 completed feature work there, test, commit and push before deploying. Do not deploy
 from feature branches, working trees, per-site snapshots or copied live source.
 
