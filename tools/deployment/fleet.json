@@ -85,9 +85,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grassguide-commons-20261204/source-manifest.json",
-      "manifest_sha256": "8b59f8b7455de081b61c10c3f968fe3c22be4244d43124a2ddc05b71fa81c57c",
-      "overlays": "/srv/kengalearn/grassguide-commons-20261204/private-overlays.json",
+      "manifest": "/srv/kengalearn/grassguide-checklist-20261218/source-manifest.json",
+      "manifest_sha256": "25d36db3a7a75fec4d9ea4723f3cedb917ec4346aba6a6aae0b4d31546330320",
+      "overlays": "/srv/kengalearn/grassguide-checklist-20261218/private-overlays.json",
       "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
     {
