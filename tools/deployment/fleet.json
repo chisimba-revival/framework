@@ -2,12 +2,12 @@
   "pins": {
     "framework": {
       "branch": "main",
-      "commit": "80c8fac75c61d663a24ddf4ed6b58b9d605b4f0d",
+      "commit": "17b4a82e35c51e0473d52af643dad395a1d61f0f",
       "remote": "git@github.com:chisimba-revival/framework.git"
     },
     "modules": {
       "branch": "main",
-      "commit": "5a028c909864db482fcecdbfc8e05dbcf8129bcf",
+      "commit": "3148a9446ec5df1ccce131f50bbd688e7e05c597",
       "remote": "git@github.com:chisimba-revival/modules.git"
     }
   },
@@ -30,7 +30,10 @@
     "discussion",
     "entitlement-service",
     "essay",
+    "events",
     "gradebook",
+    "grassguide",
+    "host-service",
     "ingestservice",
     "kanban",
     "knowledgemap",
@@ -56,6 +59,7 @@
     "rubric",
     "shop",
     "shorturl",
+    "sightsandsounds",
     "simpleblog",
     "sitepages",
     "systemmanagement",
@@ -73,10 +77,10 @@
       "source": "/srv/chisimba-com/app/current",
       "runtime_root": "/var/www/html",
       "container": "chisimba-com-web-1",
-      "manifest": "/srv/fleet-common-update-20261111/source-manifest.json",
-      "manifest_sha256": "ed7ecdc55bb83e67e97ce48dc3b2b0459b417123ea1962daca8a4394fc9dab5e",
-      "overlays": "/srv/fleet-common-update-20261111/private-overlays.json",
-      "overlays_sha256": "117ef0f4fe37bbc23d36ac77b92410d15590d60eabbb3ffc8d69c738ff658dda"
+      "manifest": "/srv/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "d90c96443db564c2dd2ad07200a297ad1b866180781975b0aa9ef11ddf07855e"
     },
     {
       "key": "kengalearn",
@@ -85,10 +89,10 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grassguide-checklist-20261218/source-manifest.json",
-      "manifest_sha256": "25d36db3a7a75fec4d9ea4723f3cedb917ec4346aba6a6aae0b4d31546330320",
-      "overlays": "/srv/kengalearn/grassguide-checklist-20261218/private-overlays.json",
-      "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      "manifest": "/srv/kengalearn/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/kengalearn/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     },
     {
       "key": "learnthebirds",
@@ -97,10 +101,10 @@
       "source": "/srv/learnthebirds.com/app/current",
       "runtime_root": "/var/www/html",
       "container": "learnthebirds-migrate-web-1",
-      "manifest": "/srv/ltb-caption-20261119/source-manifest.json",
-      "manifest_sha256": "5686e5d97434046b4428494614e3a14248df5ba95ac2340231bc316834b7b306",
-      "overlays": "/srv/fleet-common-update-20261111/private-overlays.json",
-      "overlays_sha256": "117ef0f4fe37bbc23d36ac77b92410d15590d60eabbb3ffc8d69c738ff658dda"
+      "manifest": "/srv/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "d90c96443db564c2dd2ad07200a297ad1b866180781975b0aa9ef11ddf07855e"
     },
     {
       "key": "kengapub",
@@ -109,10 +113,10 @@
       "source": "/srv/kengapub.com/app",
       "runtime_root": "/var/www/html/ch",
       "container": "kengapub-chisimba-web-1",
-      "manifest": "/srv/kengapub-favicon-20261117/source-manifest.json",
-      "manifest_sha256": "ef7ddd2360a5b91d472c54f2140949404dae320dbc1e55ccbed41e48245c73fc",
-      "overlays": "/srv/fleet-common-update-20261111/private-overlays.json",
-      "overlays_sha256": "117ef0f4fe37bbc23d36ac77b92410d15590d60eabbb3ffc8d69c738ff658dda"
+      "manifest": "/srv/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "d90c96443db564c2dd2ad07200a297ad1b866180781975b0aa9ef11ddf07855e"
     },
     {
       "key": "kengasolutions",
@@ -121,10 +125,10 @@
       "source": "/srv/kengasolutions.com/app",
       "runtime_root": "/var/www/html/ch",
       "container": "kengasolutions-chisimba-web-1",
-      "manifest": "/srv/fleet-common-update-20261111/source-manifest.json",
-      "manifest_sha256": "ed7ecdc55bb83e67e97ce48dc3b2b0459b417123ea1962daca8a4394fc9dab5e",
-      "overlays": "/srv/fleet-common-update-20261111/private-overlays.json",
-      "overlays_sha256": "117ef0f4fe37bbc23d36ac77b92410d15590d60eabbb3ffc8d69c738ff658dda"
+      "manifest": "/srv/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "d90c96443db564c2dd2ad07200a297ad1b866180781975b0aa9ef11ddf07855e"
     },
     {
       "key": "heritagetreazures",
@@ -133,10 +137,10 @@
       "source": "/srv/heritagetreazures.com/app",
       "runtime_root": "/var/www/html/ch",
       "container": "heritagetreazures-chisimba-web-1",
-      "manifest": "/srv/fleet-common-update-20261111/source-manifest.json",
-      "manifest_sha256": "ed7ecdc55bb83e67e97ce48dc3b2b0459b417123ea1962daca8a4394fc9dab5e",
-      "overlays": "/srv/fleet-common-update-20261111/private-overlays.json",
-      "overlays_sha256": "117ef0f4fe37bbc23d36ac77b92410d15590d60eabbb3ffc8d69c738ff658dda"
+      "manifest": "/srv/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "d90c96443db564c2dd2ad07200a297ad1b866180781975b0aa9ef11ddf07855e"
     },
     {
       "key": "myhairplanner",
@@ -145,10 +149,10 @@
       "source": "/srv/myhairplanner.com/app",
       "runtime_root": "/var/www/html/ch",
       "container": "myhairplanner-chisimba-web-1",
-      "manifest": "/srv/myhairplanner.com/password-release-20261124-v2/source-manifest.json",
-      "manifest_sha256": "f7b20559ddfe5bcda513081bce49eec957f9f6ba9911e4864c38e03fc5804066",
-      "overlays": "/srv/myhairplanner.com/password-release-20261124-v2/private-overlays.json",
-      "overlays_sha256": "37459e6c31a24f0ad8a98d56ee7fa4ba6cde8c4d5a6446c79588d677311bb3e1"
+      "manifest": "/srv/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "d90c96443db564c2dd2ad07200a297ad1b866180781975b0aa9ef11ddf07855e"
     },
     {
       "key": "grassworker",
@@ -157,10 +161,10 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/knowledgemap-markdown-20261203/source-manifest.json",
-      "manifest_sha256": "6d8cba52524b3a955a6b78572d2785fb79da05a58f64807cd16f3cd2cbc31724",
-      "overlays": "/srv/kengalearn/knowledgemap-markdown-20261203/private-overlays.json",
-      "overlays_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+      "manifest": "/srv/kengalearn/fleet-unified-20261218/source-manifest.json",
+      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
+      "overlays": "/srv/kengalearn/fleet-unified-20261218/private-overlays.json",
+      "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     }
   ],
   "staged_rollout": {
