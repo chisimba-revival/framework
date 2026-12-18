@@ -88,6 +88,8 @@
 .chisimba-writing-header { display:flex; align-items:flex-start; justify-content:space-between; gap:1rem; margin-bottom:.75rem; }
 .chisimba-writing-header h2 { margin:.1rem 0 0; }
 .chisimba-save-state { display:inline-flex; align-items:center; min-height:2rem; padding:.35rem .7rem; border:1px solid var(--chisimba-border); border-radius:999px; background:var(--chisimba-surface-subtle); color:var(--chisimba-text-muted); font-size:.88rem; font-weight:650; }
+.chisimba-save-state { margin-block: var(--chisimba-space-3, .75rem); }
+.chisimba-save-state--unsaved { color:var(--chisimba-danger); border-color:currentColor; background:var(--chisimba-surface); }
 .chisimba-editor-toolbar { display:flex; flex-wrap:wrap; gap:.35rem; padding:.5rem; border:1px solid var(--chisimba-border); border-bottom:0; border-radius:.65rem .65rem 0 0; background:var(--chisimba-surface-subtle); }
 .chisimba-longform-editor { min-height:32rem; padding:clamp(1rem,3vw,2.5rem); border:1px solid var(--chisimba-border); border-radius:0 0 .65rem .65rem; background:var(--chisimba-surface); color:var(--chisimba-text); line-height:1.7; outline:none; box-shadow:inset 0 1px 2px rgb(15 23 42 / 4%); }
 .chisimba-longform-editor:focus { border-color:var(--chisimba-primary); box-shadow:0 0 0 3px color-mix(in srgb,var(--chisimba-primary) 18%,transparent); }
@@ -7306,6 +7308,7 @@ a.button.chisimba-course-cta { font-size:1.125rem; font-weight:700; padding:1rem
 }
 
 /* Equal-height actions, including compact Help and nested submit forms. */
+.chisimba-form-actions + .chisimba-form-field { margin-block-start: var(--chisimba-space-4, 1rem); }
 .chisimba-form-actions--equal { align-items: stretch; flex-wrap: wrap; }
 .chisimba-form-actions--equal > form { display: flex; align-items: stretch; margin-block: 0; }
 .chisimba-form-actions--equal > .button,
@@ -7932,3 +7935,31 @@ a[data-native-embed] { overflow-wrap: anywhere; }
 .chisimba-password-toggle:hover { background: rgb(0 0 0 / 6%); }
 .chisimba-password-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: -3px; }
 .chisimba-password-toggle svg { width: 1.25rem; height: 1.25rem; }
+
+/* Shared discovery landing pages: branded introduction, real imagery and calm empty states. */
+.chisimba-discovery-hero { display:grid; grid-template-columns: 1.4fr 1fr; overflow:hidden; border:1px solid var(--chisimba-border); border-radius:var(--chisimba-editor-radius, 1rem); background:var(--chisimba-surface); margin-block:1.5rem; }
+.chisimba-discovery-hero__copy { padding:clamp(1.5rem, 4vw, 3.5rem); align-self:center; }
+.chisimba-discovery-hero__copy h1 { font-size:clamp(2rem, 4vw, 3.4rem); line-height:1.12; max-width:18ch; margin-block:.75rem 1.25rem; }
+.chisimba-discovery-hero__copy > p { max-width:55ch; }
+.chisimba-discovery-hero__media { min-height:18rem; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1rem; color:var(--chisimba-primary); background:radial-gradient(circle at 75% 20%, var(--chisimba-surface), transparent 65%), var(--chisimba-surface-subtle); }
+.chisimba-discovery-hero__media > .chisimba-icon { width:7rem; height:7rem; }
+.chisimba-discovery-hero__media > p { font-size:1.4rem; font-weight:700; letter-spacing:.08em; }
+.chisimba-discovery-hero__media > img { width:100%; height:100%; max-height:32rem; object-fit:cover; }
+.chisimba-discovery-sections { display:grid; gap:1.5rem; margin-block:2rem; }
+.chisimba-discovery-sections > .chisimba-form-card { margin:0; }
+.chisimba-discovery-empty { display:flex; align-items:center; gap:1.5rem; padding:clamp(1rem, 3vw, 2rem); background:var(--chisimba-surface-subtle); border-radius:.75rem; }
+.chisimba-discovery-empty > .chisimba-icon { flex:none; width:2.5rem; height:2.5rem; color:var(--chisimba-primary); }
+.chisimba-discovery-empty h3 { margin-block:0 .5rem; }
+.chisimba-discovery-empty p { margin:0; color:var(--chisimba-text-muted); }
+@media(max-width:700px) { .chisimba-discovery-hero { grid-template-columns:1fr; } .chisimba-discovery-hero__media { min-height:10rem; max-height:16rem; } .chisimba-discovery-hero__media > .chisimba-icon { width:4rem; height:4rem; } }
+
+/* A photograph can fill the discovery hero without becoming a CSS URL or hiding its text. */
+.chisimba-discovery-hero--photo { position:relative; isolation:isolate; grid-template-columns:1fr; background:#172323; color:var(--chisimba-text-inverse, #fff); }
+.chisimba-discovery-hero__background { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:-2; }
+.chisimba-discovery-hero--photo::before { content:""; position:absolute; inset:0; z-index:-1; background:linear-gradient(90deg,rgba(0,0,0,.82),rgba(0,0,0,.68) 55%,rgba(0,0,0,.2)); }
+.chisimba-discovery-hero--photo .chisimba-discovery-hero__copy { min-height:24rem; display:flex; flex-direction:column; justify-content:center; }
+.chisimba-discovery-hero--photo h1, .chisimba-discovery-hero--photo .chisimba-eyebrow, .chisimba-discovery-hero--photo .chisimba-discovery-hero__copy > p { color:inherit; }
+@media(max-width:700px) { .chisimba-discovery-hero--photo::before { background:rgba(0,0,0,.72); } .chisimba-discovery-hero--photo .chisimba-discovery-hero__copy { min-height:22rem; } }
+
+/* Standalone content images retain their intrinsic ratio and contribute their full height to layout. */
+.chisimba-content-image { display:block; inline-size:100%; max-inline-size:100%; block-size:auto; margin-block:0 1.25rem; border-radius:var(--chisimba-image-radius, .65rem); }

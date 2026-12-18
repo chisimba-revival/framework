@@ -19,6 +19,7 @@ $objModuleCatalogue = $this->getObject('modules', 'modulecatalogue');
 $isInstalled = $objModuleCatalogue->checkIfRegistered("bannerhelper");
 $statusBadge = '';
 $journeyBadges = '';
+$bannerAction = $this->getObject('bannercalltoaction', 'toolbar')->show();
 $siteNavigation = $this->getObject('navigationservice', 'toolbar')->usesSiteProfile();
 $bannerPillsDisabled = false;
 try {
@@ -468,9 +469,9 @@ if (!isset($pageSuppressBanner)) {
                     ) . '</span>';
                 ?></a>
             <?php endif; ?>
-            <?php if ($journeyBadges !== '' || $statusBadge !== ''): ?>
+            <?php if ($journeyBadges !== '' || $statusBadge !== '' || $bannerAction !== ''): ?>
                 <div class="chisimba-site-banner__utilities">
-                    <?php echo $journeyBadges . $statusBadge; ?>
+                    <?php echo $journeyBadges . $statusBadge . $bannerAction; ?>
                 </div>
             <?php endif; ?>
         </div>
