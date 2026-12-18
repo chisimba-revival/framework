@@ -116,7 +116,7 @@ final class ChisimbaDatabaseSchema
         return true;
     }
 
-    /** Match catalogue createIndex semantics; unique/primary belong to constraints. */
+    /** Honour explicit unique indexes. Only a constraint request can replace the normal puid primary key. */
     public function createIndex(string $table,string $name,array $definition,bool $constraint=false): bool
     {
         $this->requireOutsideTransaction();
@@ -127,7 +127,11 @@ final class ChisimbaDatabaseSchema
             $columns[]=$part;
         }
         if (!$columns) throw new InvalidArgumentException('Index fields are required.');
-        $kind=$constraint&&!empty($definition['primary'])?'PRIMARY KEY':($constraint&&!empty($definition['unique'])?'UNIQUE INDEX '.self::identifier($name):'INDEX '.self::identifier($name));
+        if ($constraint && !empty($definition['primary'])) {
+            $kind='PRIMARY KEY';
+        } else {
+            $kind=(!empty($definition['unique'])?'UNIQUE INDEX ':'INDEX ').self::identifier($name);
+        }
         if (!empty($definition['foreign'])) throw new InvalidArgumentException('Foreign constraints require an explicit schema migration.');
         $this->table->executeExactPrepared('ALTER TABLE '.self::identifier($table).' ADD '.$kind.' ('.implode(',',$columns).')');
         return true;

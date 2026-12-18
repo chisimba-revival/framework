@@ -52,6 +52,8 @@ ensureBaseline($menu->deleteLinkById('link') && $menu->getLinkById('link')===nul
 // Catalogue refreshes replace generated administration links but preserve site choices.
 require_once $app . '/core_modules/toolbar/classes/register_class_inc.php';
 class NavigationRegistrationFixture extends register {
+    // This fixture has menu links but no toolbar category tables or module loader.
+    protected function registerNavigationCategories() {}
     public array $data=[];
     public function canonicalRightForRegistration($data,$module,$scope='default'){return '';}
     public function getModuleData($module){return $this->data;}

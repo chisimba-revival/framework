@@ -27,6 +27,27 @@ $installer->insert(['id'=>'seed','body'=>"quote ' slash \\ Unicode é"],'install
 // The catalogue skips existing tables. Repeating that path must keep seed rows.
 foreach([1,2] as $pass) if (!in_array('installer_fixture',$installer->listDbTables(),true)) $installer->createTables('installer_fixture',['id'=>['type'=>'text','length'=>32]],[]);
 $fixture=dbTable::forFrameworkConnection($installer->_globalObjDb);
+// Exercise the catalogue path, which does not pass a separate constraint flag.
+$installer->createTables('owner_fixture',[
+    'id'=>['type'=>'text','length'=>32],
+    'owner'=>['type'=>'text','length'=>25],
+    'device'=>['type'=>'text','length'=>25],
+],[]);
+$installer->createTableIndex('owner_fixture','owner_device',[
+    'unique'=>true,'fields'=>['owner'=>[],'device'=>[]],
+]);
+$installer->createTableIndex('owner_fixture','device_lookup',['unique'=>false,'fields'=>['device'=>[]]]);
+$installer->createTableIndex('owner_fixture','legacy_primary',['primary'=>true,'fields'=>['id'=>[]]]);
+$write='INSERT INTO owner_fixture (id,owner,device) VALUES (?,?,?) ON DUPLICATE KEY UPDATE id=VALUES(id)';
+foreach ([['old','a','red'],['new','a','red'],['new','a','green'],['new','b','red']] as $row) {
+    $fixture->executeExactPrepared($write,$row);
+}
+$counts=$fixture->selectExactPrepared('SELECT COUNT(*) AS total, COUNT(DISTINCT id) AS ids FROM owner_fixture')[0];
+if ((int)$counts['total']!==3 || (int)$counts['ids']!==1) throw new RuntimeException('Explicit unique or ordinary index contract failed');
+$installer->createTables('checklist_fixture',['user_id'=>['type'=>'text','length'=>25]],[]);
+$installer->createTableIndex('checklist_fixture','checklist_owner',['unique'=>true,'fields'=>['user_id'=>[]]]);
+foreach ([1,2] as $pass) $fixture->executeExactPrepared('INSERT INTO checklist_fixture (user_id) VALUES (?) ON DUPLICATE KEY UPDATE user_id=user_id',['same']);
+if (count($fixture->selectExactPrepared('SELECT user_id FROM checklist_fixture'))!==1) throw new RuntimeException('Duplicate checklist owner');
 if ($fixture->selectExactPrepared('SELECT body FROM installer_fixture')[0]['body']!=="quote ' slash \\ Unicode é") throw new RuntimeException('Installer seed changed');
 if (isset($_SESSION['DbObj'])||isset($_SESSION['pearDbManager'])) throw new RuntimeException('Live connection leaked into session');
 if (class_exists('MDB2',false)) throw new RuntimeException('Native installer loaded MDB2');
