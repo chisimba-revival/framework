@@ -89,9 +89,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/fleet-unified-20261218/source-manifest.json",
-      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
-      "overlays": "/srv/kengalearn/fleet-unified-20261218/private-overlays.json",
+      "manifest": "/srv/kengalearn/grass-sync-20261221/source-manifest.json",
+      "manifest_sha256": "4752a5a6d11f77f74b64496376a3a2350ae861dddd75f4fb4c188fab54dd812f",
+      "overlays": "/srv/kengalearn/grass-sync-20261221/private-overlays.json",
       "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     },
     {
@@ -161,19 +161,19 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/fleet-unified-20261218/source-manifest.json",
-      "manifest_sha256": "64bdedafdb712f5b4e9b3ce7f72787f602a9ca71aa386161b215f332b3a327d3",
-      "overlays": "/srv/kengalearn/fleet-unified-20261218/private-overlays.json",
+      "manifest": "/srv/kengalearn/grass-sync-20261221/source-manifest.json",
+      "manifest_sha256": "4752a5a6d11f77f74b64496376a3a2350ae861dddd75f4fb4c188fab54dd812f",
+      "overlays": "/srv/kengalearn/grass-sync-20261221/private-overlays.json",
       "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     }
   ],
   "staged_rollout": {
-    "description": "KengaLearn Knowledge Map Markdown export from reconciled GitHub main; other sites unchanged.",
-    "framework_commit": "be2e79ba1027c93a09f24c827e4b3421f285a232",
-    "modules_commit": "86ec0955593bc8fadb6769e997cf1c2894409be1",
+    "description": "KengaLearn Grass Guide project downloads and private note sync. Other sites unchanged.",
+    "framework_commit": "a76a7a8a4784240b779366cea2b9941bace57e52",
+    "modules_commit": "c0ef806ae610f0f59694e843c5eeb435c4f2b971",
     "completed_sites": [
       "kengalearn.com"
     ],
-    "record": "rollouts/20261203-kengalearn-markdown.md"
+    "record": "rollouts/20261221-grass-projects.md"
   }
 }
