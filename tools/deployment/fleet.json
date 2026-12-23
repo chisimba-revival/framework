@@ -89,9 +89,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grass-sync-20261221/source-manifest.json",
-      "manifest_sha256": "4752a5a6d11f77f74b64496376a3a2350ae861dddd75f4fb4c188fab54dd812f",
-      "overlays": "/srv/kengalearn/grass-sync-20261221/private-overlays.json",
+      "manifest": "/srv/kengalearn/grass-observations-20261223/source-manifest.json",
+      "manifest_sha256": "ff4fb135b45729ca9149892ec3b1c423d9a0352caad930fcf629acd8d23aec0e",
+      "overlays": "/srv/kengalearn/grass-observations-20261223/private-overlays.json",
       "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     },
     {
@@ -161,19 +161,19 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/grass-sync-20261221/source-manifest.json",
-      "manifest_sha256": "4752a5a6d11f77f74b64496376a3a2350ae861dddd75f4fb4c188fab54dd812f",
-      "overlays": "/srv/kengalearn/grass-sync-20261221/private-overlays.json",
+      "manifest": "/srv/kengalearn/grass-observations-20261223/source-manifest.json",
+      "manifest_sha256": "ff4fb135b45729ca9149892ec3b1c423d9a0352caad930fcf629acd8d23aec0e",
+      "overlays": "/srv/kengalearn/grass-observations-20261223/private-overlays.json",
       "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     }
   ],
   "staged_rollout": {
-    "description": "KengaLearn Grass Guide project downloads and private note sync. Other sites unchanged.",
-    "framework_commit": "a76a7a8a4784240b779366cea2b9941bace57e52",
-    "modules_commit": "c0ef806ae610f0f59694e843c5eeb435c4f2b971",
+    "description": "KengaLearn Grass Guide expert guidance and private submission review. Other sites unchanged.",
+    "framework_commit": "e9f8b24255c0a1800934fbfeae1ae8286c24e965",
+    "modules_commit": "8c9f64cee8962bd1f38b6b3a55ee267bafaa24f3",
     "completed_sites": [
       "kengalearn.com"
     ],
-    "record": "rollouts/20261221-grass-projects.md"
+    "record": "rollouts/20261223-grass-observations.md"
   }
 }
