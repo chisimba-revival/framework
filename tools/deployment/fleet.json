@@ -89,9 +89,9 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-production-web-1",
-      "manifest": "/srv/kengalearn/grass-photos-20261224/source-manifest.json",
-      "manifest_sha256": "7b59bf12ee4c24715b1c31717e0f4a1c1b8d4fe109c66b87dfc98a173bf2f932",
-      "overlays": "/srv/kengalearn/grass-photos-20261224/private-overlays.json",
+      "manifest": "/srv/kengalearn/grass-camera-20261224/source-manifest.json",
+      "manifest_sha256": "899c30bad6e7f7164052fcf811bb610d5e58d4f5614166e32d833bd6f6ad3fc5",
+      "overlays": "/srv/kengalearn/grass-camera-20261224/private-overlays.json",
       "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     },
     {
@@ -161,19 +161,19 @@
       "source": "/srv/kengalearn/app/current",
       "runtime_root": "/var/www/html",
       "container": "kengalearn-grassguide-worker",
-      "manifest": "/srv/kengalearn/grass-photos-20261224/source-manifest.json",
-      "manifest_sha256": "7b59bf12ee4c24715b1c31717e0f4a1c1b8d4fe109c66b87dfc98a173bf2f932",
-      "overlays": "/srv/kengalearn/grass-photos-20261224/private-overlays.json",
+      "manifest": "/srv/kengalearn/grass-camera-20261224/source-manifest.json",
+      "manifest_sha256": "899c30bad6e7f7164052fcf811bb610d5e58d4f5614166e32d833bd6f6ad3fc5",
+      "overlays": "/srv/kengalearn/grass-camera-20261224/private-overlays.json",
       "overlays_sha256": "b839e2af49a45463fdc21342ba4480a10202c30b8392732eee64bc4a435b80fe"
     }
   ],
   "staged_rollout": {
-    "description": "KengaLearn Grass Guide photo workspace. Other sites unchanged.",
-    "framework_commit": "e18d6668740546c80ed6b5b9f46229138b41bae8",
-    "modules_commit": "5bde3d378f8d74bd6c1cab57f33775d66bc9fab4",
+    "description": "KengaLearn Grass Guide administrator camera uploads. Other sites unchanged.",
+    "framework_commit": "44d5d6cf20dcfc6d96103237c945cfb7cf79c040",
+    "modules_commit": "e57e2a8510a5a986e3d46021894f45d629d4cbd5",
     "completed_sites": [
       "kengalearn.com"
     ],
-    "record": "rollouts/20261224-grass-photos.md"
+    "record": "rollouts/20261224-grass-camera.md"
   }
 }
